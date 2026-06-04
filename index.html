@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Deng Zhao's personal homepage at China University of Geosciences (Beijing)."
+      content="Deng Zhao, Associate Professor at the School of Artificial Intelligence, China University of Geosciences (Beijing)."
     />
     <title>Deng Zhao | Personal Homepage</title>
     <style>
@@ -316,6 +316,53 @@
         gap: 14px;
       }
 
+      .publication-list {
+        display: grid;
+        gap: 14px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        counter-reset: paper;
+      }
+
+      .publication-list li {
+        position: relative;
+        min-height: 78px;
+        padding: 16px 18px 16px 58px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+        box-shadow: 0 10px 28px rgba(32, 51, 46, 0.06);
+        counter-increment: paper;
+      }
+
+      .publication-list li::before {
+        content: counter(paper);
+        position: absolute;
+        top: 17px;
+        left: 18px;
+        width: 26px;
+        height: 26px;
+        display: grid;
+        place-items: center;
+        border-radius: 7px;
+        color: #fff;
+        background: var(--green);
+        font-size: 0.82rem;
+        font-weight: 760;
+      }
+
+      .publication-list strong {
+        color: var(--ink);
+      }
+
+      .publication-meta {
+        display: block;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
       .timeline-item {
         display: grid;
         grid-template-columns: 170px minmax(0, 1fr);
@@ -427,7 +474,7 @@
         <div class="nav-links">
           <a href="#about">About</a>
           <a href="#research">Research</a>
-          <a href="#work">Work</a>
+          <a href="#work">Publications</a>
           <a href="#contact">Contact</a>
         </div>
       </nav>
@@ -436,36 +483,37 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div>
-          <p class="eyebrow">China University of Geosciences (Beijing)</p>
+          <p class="eyebrow">School of Artificial Intelligence / CUGB</p>
           <h1 id="hero-title">Deng Zhao</h1>
           <p class="lead">
-            A personal academic homepage for sharing research interests, project notes, technical
-            practice, and open-source work around earth science and scientific computing.
+            Associate Professor and Ph.D. Supervisor at China University of Geosciences (Beijing),
+            working on Internet of Things, service computing, and artificial intelligence.
           </p>
           <div class="actions">
-            <a class="button primary" href="#research">View Research</a>
+            <a class="button primary" href="#work">First-author Papers</a>
+            <a class="button" href="mailto:zhaodeng@cugb.edu.cn">Email</a>
             <a class="button" href="https://github.com/DengZhao-CUGB">GitHub Profile</a>
           </div>
           <div class="quick-facts" aria-label="Profile highlights">
             <div class="fact">
-              <strong>Affiliation</strong>
-              <span>China University of Geosciences (Beijing)</span>
+              <strong>Position</strong>
+              <span>Associate Professor / Ph.D. Supervisor</span>
             </div>
             <div class="fact">
               <strong>Focus</strong>
-              <span>Geoscience, data analysis, and reproducible research</span>
+              <span>IoT, service computing, artificial intelligence</span>
             </div>
             <div class="fact">
-              <strong>Site</strong>
-              <span>GitHub Pages personal homepage</span>
+              <strong>Profile</strong>
+              <span>Google Scholar / ResearcherID GOK-1013-2022</span>
             </div>
           </div>
         </div>
 
         <aside class="portrait-panel" aria-label="Abstract geological texture">
           <div class="profile-badge">
-            <b>Open, concise, research-oriented.</b>
-            <span>Built as a lightweight static homepage that is easy to edit and publish.</span>
+            <b>Research in trustworthy intelligent services.</b>
+            <span>Monitoring, adaptation, resilience, and AI-enabled knowledge services.</span>
           </div>
         </aside>
       </section>
@@ -475,31 +523,31 @@
           <div class="section-heading">
             <h2>About</h2>
             <p>
-              This homepage collects academic identity, current interests, and selected work in one
-              place. It is designed for quick scanning by collaborators, classmates, and visitors
-              from GitHub.
+              Deng Zhao is an Associate Professor at the School of Artificial Intelligence, China
+              University of Geosciences (Beijing). Her work connects IoT service systems,
+              service-oriented computing, and AI methods for reliable intelligent services.
             </p>
           </div>
           <div class="grid">
             <article class="card">
-              <h3>Academic Profile</h3>
+              <h3>Current Role</h3>
               <p>
-                Deng Zhao is affiliated with China University of Geosciences (Beijing), with a
-                homepage prepared for research communication and portfolio sharing.
+                Associate Professor and Ph.D. Supervisor at CUGB, teaching Pattern Recognition,
+                Knowledge Graph, and Frontiers in Artificial Intelligence.
               </p>
             </article>
             <article class="card">
-              <h3>Research Style</h3>
+              <h3>Research Profile</h3>
               <p>
-                Emphasis on clear questions, transparent workflows, and computational tools that
-                make scientific results easier to inspect, reproduce, and extend.
+                H-index 14, with publications in IEEE Transactions on Services Computing, IEEE
+                Transactions on Mobile Computing, and IEEE ICWS.
               </p>
             </article>
             <article class="card">
-              <h3>What This Site Hosts</h3>
+              <h3>Recognition</h3>
               <p>
-                Research notes, selected projects, publication updates, teaching material, and
-                links to code repositories can be added here as the portfolio grows.
+                Recipient of the 2025 MSCA Postdoctoral Fellowships Seal of Excellence and the
+                National Scholarship for Doctoral Students.
               </p>
             </article>
           </div>
@@ -511,42 +559,42 @@
           <div class="section-heading">
             <h2>Research Interests</h2>
             <p>
-              The page is structured around geoscience and computing themes, leaving room for
-              detailed publication lists and project pages when they are ready.
+              Her research focuses on dependable intelligent services, especially how IoT and edge
+              service systems can be monitored, adapted, and evaluated under uncertainty.
             </p>
           </div>
           <div class="grid">
             <article class="card">
-              <h3>Earth Science Data</h3>
+              <h3>IoT Service Monitoring</h3>
               <p>
-                Organizing field, laboratory, and remote-sensing data into readable analysis
-                workflows.
+                Formal specification and runtime monitoring for composite services in IoT and edge
+                networks.
               </p>
               <div class="tag-row">
-                <span class="tag">Geoscience</span>
-                <span class="tag">Data</span>
+                <span class="tag">Signal Temporal Logic</span>
+                <span class="tag">Edge Services</span>
               </div>
             </article>
             <article class="card">
-              <h3>Scientific Computing</h3>
+              <h3>Adaptive Services</h3>
               <p>
-                Using code to support modeling, visualization, uncertainty checks, and repeatable
-                research habits.
+                Service composition, dynamic adaptation, resilience evaluation, and QoS-aware
+                decision making.
               </p>
               <div class="tag-row">
-                <span class="tag">Python</span>
-                <span class="tag">Visualization</span>
+                <span class="tag">Service Computing</span>
+                <span class="tag">Resilience</span>
               </div>
             </article>
             <article class="card">
-              <h3>Open Knowledge</h3>
+              <h3>AI and Knowledge Services</h3>
               <p>
-                Publishing notes and small tools so research ideas can be reviewed, reused, and
-                improved in public.
+                Knowledge graphs, AI reasoning, and intelligent geo-knowledge services for natural
+                resources research.
               </p>
               <div class="tag-row">
-                <span class="tag">GitHub</span>
-                <span class="tag">Open Source</span>
+                <span class="tag">Knowledge Graph</span>
+                <span class="tag">AI Reasoning</span>
               </div>
             </article>
           </div>
@@ -556,44 +604,70 @@
       <section id="work">
         <div class="section-inner">
           <div class="section-heading">
-            <h2>Selected Work</h2>
+            <h2>First-author Publications</h2>
             <p>
-              Replace these entries with published papers, datasets, notebooks, course projects, or
-              conference materials as they become available.
+              A concise list of peer-reviewed journal and conference papers where Deng Zhao is the
+              first author. Full publication records are available through Google Scholar.
             </p>
           </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <time>Now</time>
-              <div>
-                <h3>Personal GitHub Pages Homepage</h3>
-                <p>
-                  A fast, responsive, single-page academic site for presenting identity, interests,
-                  and links without requiring a build system.
-                </p>
-              </div>
-            </article>
-            <article class="timeline-item">
-              <time>Research</time>
-              <div>
-                <h3>Project Notes and Reproducible Workflows</h3>
-                <p>
-                  Space for notebooks, figures, datasets, and short summaries that document methods
-                  and results.
-                </p>
-              </div>
-            </article>
-            <article class="timeline-item">
-              <time>Publication</time>
-              <div>
-                <h3>Publications and Presentations</h3>
-                <p>
-                  Add journal articles, preprints, conference posters, and talks here with DOI,
-                  slides, and repository links.
-                </p>
-              </div>
-            </article>
-          </div>
+          <ol class="publication-list">
+            <li>
+              <strong>BSTL: Bayesian STL for Predictive Edge Service Monitoring with Probabilistic Guarantees.</strong>
+              <span class="publication-meta">IEEE Transactions on Services Computing, 2026, 19(1): 14-31.</span>
+            </li>
+            <li>
+              <strong>CSTL: Compositional Signal Temporal Logic for Adaptive Edge Service Monitoring.</strong>
+              <span class="publication-meta">IEEE Transactions on Services Computing, 2024, 17(2): 482-496.</span>
+            </li>
+            <li>
+              <strong>Anomaly and Interestingness Detection in Timed Hierarchical Business Processes.</strong>
+              <span class="publication-meta">IEEE Transactions on Engineering Management, 2024, 71: 12619-12634.</span>
+            </li>
+            <li>
+              <strong>ASTL: Accumulative STL with a Novel Robustness Metric for IoT Service Monitoring.</strong>
+              <span class="publication-meta">IEEE Transactions on Mobile Computing, 2023, 22(10): 5751-5768.</span>
+            </li>
+            <li>
+              <strong>CTL-Based Adaptive Service Composition in Edge Networks.</strong>
+              <span class="publication-meta">IEEE Transactions on Services Computing, 2023, 16(2): 1051-1065.</span>
+            </li>
+            <li>
+              <strong>Reinforcement Learning-enabled Efficient Data Gathering in Underground Wireless Sensor Networks.</strong>
+              <span class="publication-meta">Personal and Ubiquitous Computing, 2023, 27(3): 581-598.</span>
+            </li>
+            <li>
+              <strong>BSTL: Bayesian Signal Temporal Logic for Predictive Edge Service Monitoring.</strong>
+              <span class="publication-meta">IEEE International Conference on Web Services, 2025, pp. 453-462.</span>
+            </li>
+            <li>
+              <strong>A Novel Compositional Specification-Based Adaptive Edge Service Monitoring.</strong>
+              <span class="publication-meta">IEEE International Conference on Web Services, 2023, pp. 310-317.</span>
+            </li>
+            <li>
+              <strong>ASTL: Accumulative Signal Temporal Logic for IoT Service Monitoring.</strong>
+              <span class="publication-meta">IEEE International Conference on Web Services, 2022, pp. 256-265.</span>
+            </li>
+            <li>
+              <strong>CTL-Based Dynamic IoT Service Composition.</strong>
+              <span class="publication-meta">IEEE International Conference on Web Services, 2021, pp. 381-388.</span>
+            </li>
+            <li>
+              <strong>Detecting Temporal Anomaly and Interestingness in Timed Business Process Models.</strong>
+              <span class="publication-meta">IEEE International Conference on Web Services, 2020, pp. 418-422.</span>
+            </li>
+            <li>
+              <strong>Energy-Aware Composition for Service-Oriented Wireless Sensor Networks.</strong>
+              <span class="publication-meta">International Conference on Service-Oriented Computing, 2016, pp. 117-121.</span>
+            </li>
+            <li>
+              <strong>An Energy-Aware Service Composition Mechanism in Service-Oriented Wireless Sensor Networks.</strong>
+              <span class="publication-meta">IEEE International Congress on Internet of Things, 2017, pp. 89-96.</span>
+            </li>
+            <li>
+              <strong>Multi-Application Query Optimization for Shared WSNs Leveraging Caching Mechanism.</strong>
+              <span class="publication-meta">IEEE International Conference on Advanced and Trusted Computing, 2016, pp. 461-466.</span>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -603,11 +677,19 @@
             <p class="eyebrow">Contact</p>
             <h2>Let us connect.</h2>
             <p>
-              For collaboration, code, or site updates, the GitHub profile is the most reliable
-              public entry point until more contact details are added.
+              For academic collaboration, student supervision, or research communication, please
+              contact Deng Zhao by email or visit her public research profiles.
             </p>
           </div>
           <div class="contact-links">
+            <a class="contact-link" href="mailto:zhaodeng@cugb.edu.cn">
+              <strong>Email</strong>
+              <span>zhaodeng@cugb.edu.cn</span>
+            </a>
+            <a class="contact-link" href="https://scholar.google.com/citations?user=DengZhao">
+              <strong>Google Scholar</strong>
+              <span>user=DengZhao</span>
+            </a>
             <a class="contact-link" href="https://github.com/DengZhao-CUGB">
               <strong>GitHub</strong>
               <span>DengZhao-CUGB</span>
