@@ -164,23 +164,39 @@
         font-weight: 710;
         background: #fff;
         box-shadow: 0 10px 24px rgba(34, 58, 51, 0.08);
+        cursor: pointer;
       }
 
       .portrait-panel {
         position: relative;
         min-height: 320px;
         display: flex;
+        flex-direction: column;
         align-items: center;
         justify-content: center;
+        gap: 16px;
       }
       .circle-photo {
-        width: 280px;
-        height: 280px;
+        width: 260px;
+        height: 260px;
         border-radius: 50%;
         object-fit: cover;
         border: 4px solid white;
         box-shadow: var(--shadow);
         background: #dfece6;
+      }
+      .upload-btn {
+        background: var(--green);
+        color: white;
+        border: none;
+        border-radius: 30px;
+        padding: 6px 14px;
+        font-size: 0.75rem;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+      .upload-btn:hover {
+        background: #1a4f42;
       }
 
       section {
@@ -418,7 +434,9 @@
             </div>
           </div>
           <aside class="portrait-panel">
-            <img class="circle-photo" src="https://via.placeholder.com/280x280?text=Deng+Zhao" alt="Deng Zhao Portrait" id="profilePhoto">
+            <img class="circle-photo" id="profilePhoto" src="https://via.placeholder.com/280x280?text=Upload+Photo" alt="Profile Photo">
+            <input type="file" id="photoUpload" accept="image/jpeg,image/png,image/jpg" style="display: none;" />
+            <button class="upload-btn" id="uploadPhotoBtn" data-i18n="upload_photo">上传照片</button>
           </aside>
         </div>
       </section>
@@ -449,109 +467,108 @@
         </div>
       </section>
 
-      <!-- 论文列表：严格按照CV内容，作者加粗本人并加*通讯，删除了原PUC论文（第6篇） -->
+      <!-- 论文列表：严格按照CV，通讯作者为Zhangbing Zhou 加 * -->
       <section id="publications">
         <div class="section-inner">
           <div class="section-heading">
             <h2 data-i18n="pubs_title">Selected Publications</h2>
           </div>
           <ol class="publication-list">
-            <!-- 1 TSC 2026 -->
+            <!-- 1 -->
             <li>
               <div class="pub-title">BSTL: Bayesian STL for Predictive Edge Service Monitoring with Probabilistic Guarantees.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Xiaoyan Meng, Xiao Xue, Ruixi Pan, Walid Gaaloul</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Xiaoyan Meng, Xiao Xue, Ruixi Pan, Walid Gaaloul</div>
               <div class="pub-venue"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Services Computing (TSC), 2026, 19(1): 14-31.</div>
             </li>
-            <!-- 2 TSC 2024 -->
+            <!-- 2 -->
             <li>
               <div class="pub-title">CSTL: Compositional Signal Temporal Logic for Adaptive Edge Service Monitoring.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Wenbo Zhang, Xiao Xue, Shuiguang Deng, Walid Gaaloul</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Wenbo Zhang, Xiao Xue, Shuiguang Deng, Walid Gaaloul</div>
               <div class="pub-venue"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Services Computing (TSC), 2024, 17(2): 482-496.</div>
             </li>
-            <!-- 3 TEM 2024 -->
+            <!-- 3 -->
             <li>
               <div class="pub-title">Anomaly and Interestingness Detection in Timed Hierarchical Business Processes.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong></div>
               <div class="pub-venue"><span class="ccf-badge">(CAA B)</span> IEEE Transactions on Engineering Management (TEM), 2024, 71: 12619-12634.</div>
             </li>
-            <!-- 4 TMC 2023 -->
+            <!-- 4 -->
             <li>
               <div class="pub-title">ASTL: Accumulative STL with a Novel Robustness Metric for IoT Service Monitoring.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Zhipeng Cai, Sami Yangui, Xiao Xue</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Zhipeng Cai, Sami Yangui, Xiao Xue</div>
               <div class="pub-venue"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Mobile Computing (TMC), 2023, 22(10): 5751-5768.</div>
             </li>
-            <!-- 5 TSC 2023 -->
+            <!-- 5 -->
             <li>
               <div class="pub-title">CTL-Based Adaptive Service Composition in Edge Networks.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Patrick C. K. Hung, Shuiguang Deng, Xiao Xue, Walid Gaaloul</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Patrick C. K. Hung, Shuiguang Deng, Xiao Xue, Walid Gaaloul</div>
               <div class="pub-venue"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Services Computing (TSC), 2023, 16(2): 1051-1065.</div>
             </li>
-            <!-- 已删除第6篇 PUC 2023 论文 -->
-            <!-- 7 Journal of Software 2024 (新增，非本人一作但保留) -->
+            <!-- 6 Journal of Software -->
             <li>
               <div class="pub-title">Compositional Temporal Logic for Associative Quantitative Monitoring of Composite Services.</div>
-              <div class="pub-authors">Zhangbing Zhou, <strong>Deng Zhao</strong>, Wenbo Zhang, Xiao Sun, Xiao Xue</div>
+              <div class="pub-authors"><strong>Zhangbing Zhou*</strong>, Deng Zhao, Wenbo Zhang, Xiao Sun, Xiao Xue</div>
               <div class="pub-venue">Journal of Software, 2024, 35(12): 5419-5451.</div>
             </li>
-            <!-- 8 TSMC 2018 -->
+            <!-- 7 TSMC -->
             <li>
               <div class="pub-title">Cache-Aware Query Optimization in Multi-application Sharing Wireless Sensor Networks.</div>
-              <div class="pub-authors">Zhangbing Zhou, <strong>Deng Zhao</strong>, Gerhard Hancke, Lei Shu, Yunchuan Sun</div>
+              <div class="pub-authors"><strong>Zhangbing Zhou*</strong>, Deng Zhao, Gerhard Hancke, Lei Shu, Yunchuan Sun</div>
               <div class="pub-venue">IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMC), 2018, 48(3): 401-417.</div>
             </li>
-            <!-- 9 FGCS 2018 -->
+            <!-- 8 FGCS -->
             <li>
               <div class="pub-title">Energy-Aware Composition for Wireless Sensor Networks as a Service.</div>
-              <div class="pub-authors">Zhangbing Zhou, <strong>Deng Zhao</strong>, Lu Liu</div>
+              <div class="pub-authors"><strong>Zhangbing Zhou*</strong>, Deng Zhao, Lu Liu</div>
               <div class="pub-venue">Future Generation Computer Systems (FGCS), 2018, 80: 299-310.</div>
             </li>
-            <!-- 10 IoTJ 2024 -->
+            <!-- 9 IoTJ -->
             <li>
               <div class="pub-title">Energy-Efficient Online Service Migration in Edge Networks.</div>
-              <div class="pub-authors">Jiangwei Li, <strong>Deng Zhao</strong>, Zhensheng Shi, Lin Meng, Walid Gaaloul, Zhangbing Zhou</div>
+              <div class="pub-authors">Jiangwei Li, Deng Zhao, Zhensheng Shi, Lin Meng, Walid Gaaloul, <strong>Zhangbing Zhou*</strong></div>
               <div class="pub-venue">IEEE Internet of Things Journal (IoTJ), 2024, 11(18): 29689-29708.</div>
             </li>
-            <!-- 会议论文部分: 展示代表性会议论文 (ICWS等) 保持作者行规范 -->
+            <!-- 会议系列 (代表性) -->
             <li>
               <div class="pub-title">BSTL: Bayesian Signal Temporal Logic for Predictive Edge Service Monitoring.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Shuiguang Deng, Xiao Xue, Ruixi Pan, Jiangwei Li, Sami Yangui</div>
-              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services (ICWS), 2025, pp. 453-462.</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Shuiguang Deng, Xiao Xue, Ruixi Pan, Jiangwei Li, Sami Yangui</div>
+              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE ICWS, 2025, pp. 453-462.</div>
             </li>
             <li>
               <div class="pub-title">A Novel Compositional Specification-Based Adaptive Edge Service Monitoring.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Xiao Xue, Jin Diao, Bo Liu, Walid Gaaloul</div>
-              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services (ICWS), 2023, pp. 310-317.</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Xiao Xue, Jin Diao, Bo Liu, Walid Gaaloul</div>
+              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE ICWS, 2023, pp. 310-317.</div>
             </li>
             <li>
               <div class="pub-title">ASTL: Accumulative Signal Temporal Logic for IoT Service Monitoring.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Zhipeng Cai, Teng Long, Sami Yangui, Xiao Xue</div>
-              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services (ICWS), 2022, pp. 256-265.</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Zhipeng Cai, Teng Long, Sami Yangui, Xiao Xue</div>
+              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE ICWS, 2022, pp. 256-265.</div>
             </li>
             <li>
               <div class="pub-title">CTL-Based Dynamic IoT Service Composition.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Xiao Xue, Zhuofeng Zhao, Walid Gaaloul, Wenbo Zhang</div>
-              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services (ICWS), 2021, pp. 381-388.</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Xiao Xue, Zhuofeng Zhao, Walid Gaaloul, Wenbo Zhang</div>
+              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE ICWS, 2021, pp. 381-388.</div>
             </li>
             <li>
               <div class="pub-title">Detecting Temporal Anomaly and Interestingness in Timed Business Process Models.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Yasha Wang, Walid Gaaloul</div>
-              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services (ICWS), 2020, pp. 418-422.</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Yasha Wang, Walid Gaaloul</div>
+              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> IEEE ICWS, 2020, pp. 418-422.</div>
             </li>
             <li>
               <div class="pub-title">Energy-Aware Composition for Service-Oriented Wireless Sensor Networks.</div>
-              <div class="pub-authors"><strong>Deng Zhao</strong><strong>*</strong>, Zhangbing Zhou, Yucong Duan, Patrick C.K. Hung</div>
-              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> International Conference on Service-Oriented Computing (ICSOC), 2016, pp. 117-121.</div>
+              <div class="pub-authors">Deng Zhao, <strong>Zhangbing Zhou*</strong>, Yucong Duan, Patrick C.K. Hung</div>
+              <div class="pub-venue"><span class="ccf-badge">(CCF B)</span> ICSOC, 2016, pp. 117-121.</div>
             </li>
           </ol>
         </div>
       </section>
 
-      <!-- Services板块：先放Publicity Co-Chair / Session Chair，再放PC Member，内容同步CV -->
+      <!-- Services板块：按顺序，去掉特定条目，并修改审稿人标题为Journal Reviewer -->
       <section id="services" class="band">
         <div class="section-inner">
           <div class="section-heading">
             <h2 data-i18n="services_title">学术服务</h2>
-            <p data-i18n="services_desc">担任国际会议/期刊学术服务工作。</p>
+            <!-- 已按要求移除描述句子 -->
           </div>
           <div class="services-grid">
             <div class="service-category">
@@ -559,8 +576,7 @@
               <ul>
                 <li>2025 IEEE International Conference on Web Services (ICWS), Session Chair</li>
                 <li>2024 International Conference on Service-Oriented Computing (ICSOC), Publicity Co-Chair</li>
-                <li>2024 IEEE ICWS, Session Chair (IoT and Edge Services Track)</li>
-                <li>2022 IEEE SCC, Session Chair</li>
+                <!-- 已删除2024 IEEE ICWS Session Chair 和 2022 IEEE SCC 条目 -->
               </ul>
             </div>
             <div class="service-category">
@@ -570,11 +586,11 @@
                 <li>2025 IEEE International Conference on Web Services (ICWS)</li>
                 <li>CCF 19th International Conference on Service Science (ICSS 2026)</li>
                 <li>2024 27th International Conference on Computer Supported Cooperative Work in Design (CSCWD)</li>
-                <li>ICSOC 2024, IEEE SCC 2025, CollaborateCom 2022-2024</li>
+                <!-- 已删除 ICSOC 2024, IEEE SCC 2025, CollaborateCom 2022-2024 -->
               </ul>
             </div>
             <div class="service-category">
-              <h3 data-i18n="reviewer_title">Transaction / Journal Reviewer</h3>
+              <h3 data-i18n="reviewer_title">Journal Reviewer</h3>
               <ul>
                 <li>IEEE Transactions on Services Computing (TSC)</li>
                 <li>IEEE Transactions on Knowledge and Data Engineering (TKDE)</li>
@@ -598,6 +614,7 @@
     </footer>
 
     <script>
+      // 中英文翻译
       const translations = {
         'zh-CN': {
           brand_name: '赵登',
@@ -605,6 +622,7 @@
           name_title: '赵登',
           bio_lead: '副教授，中国地质大学（北京）人工智能学院。',
           email_btn: '邮箱', cugb_btn: '地大主页', gs_btn: '谷歌学术',
+          upload_photo: '上传照片',
           research_title_main: '研究兴趣',
           research_desc: '物联网、服务计算与人工智能。主要研究可信智能服务，尤其关注物联网与边缘服务系统在不确定性下的监控、自适应及弹性评估。',
           research_card1_title: '物联网服务监控', research_card1_desc: '基于时序逻辑的形式化规约与运行时监控，保障边缘服务可靠性。',
@@ -615,10 +633,9 @@
           tag_kg: '知识图谱', tag_ai: 'AI推理',
           pubs_title: '部分论文',
           services_title: '学术服务',
-          services_desc: '担任国际会议/期刊学术服务工作。',
           chair_title: 'Publicity Co-Chair / Session Chair',
           pc_title: 'Program Committee Member',
-          reviewer_title: 'Transaction / Journal Reviewer',
+          reviewer_title: 'Journal Reviewer',
           footer_copyright: '© 2026 赵登', footer_built: '基于 GitHub Pages 构建'
         },
         en: {
@@ -627,20 +644,20 @@
           name_title: 'Deng Zhao',
           bio_lead: 'Associate Professor, School of Artificial Intelligence, China University of Geosciences (Beijing).',
           email_btn: 'Email', cugb_btn: 'CUGB Profile', gs_btn: 'Google Scholar',
+          upload_photo: 'Upload Photo',
           research_title_main: 'Research Interests',
-          research_desc: 'IoT, service computing, and artificial intelligence. Focus on dependable intelligent services, monitoring, adaptation, resilience in IoT and edge systems under uncertainty.',
-          research_card1_title: 'IoT Service Monitoring', research_card1_desc: 'Formal specification and runtime monitoring for composite services in IoT and edge networks.',
+          research_desc: 'IoT, service computing, and AI. Dependable intelligent services, monitoring, adaptation, resilience in IoT-edge systems.',
+          research_card1_title: 'IoT Service Monitoring', research_card1_desc: 'Formal specification and runtime monitoring for composite services.',
           tag_stl: 'Signal Temporal Logic', tag_edge: 'Edge Services',
-          research_card2_title: 'Adaptive Service Composition', research_card2_desc: 'Service composition, dynamic adaptation, resilience evaluation, QoS-aware decision making.',
+          research_card2_title: 'Adaptive Service Composition', research_card2_desc: 'Composition, dynamic adaptation, resilience, QoS decision.',
           tag_sc: 'Service Computing', tag_resilience: 'Resilience',
-          research_card3_title: 'AI and Knowledge Services', research_card3_desc: 'Knowledge graphs, AI reasoning, geoscience LLM and intelligent knowledge services.',
+          research_card3_title: 'AI & Knowledge Services', research_card3_desc: 'Knowledge graphs, AI reasoning, geoscience LLM, intelligent services.',
           tag_kg: 'Knowledge Graph', tag_ai: 'AI Reasoning',
           pubs_title: 'Selected Publications',
           services_title: 'Services',
-          services_desc: 'Academic service contributions to the research community.',
           chair_title: 'Publicity Co-Chair / Session Chair',
           pc_title: 'Program Committee Member',
-          reviewer_title: 'Transaction / Journal Reviewer',
+          reviewer_title: 'Journal Reviewer',
           footer_copyright: '© 2026 Deng Zhao', footer_built: 'Built for GitHub Pages.'
         }
       };
@@ -653,7 +670,8 @@
         document.querySelectorAll('[data-i18n]').forEach(el => {
           const key = el.getAttribute('data-i18n');
           if (dict[key]) {
-            if (el.tagName === 'IMG') el.alt = dict[key];
+            if (el.tagName === 'INPUT') el.placeholder = dict[key];
+            else if (el.tagName === 'BUTTON') el.innerText = dict[key];
             else el.innerHTML = dict[key];
           }
         });
@@ -661,9 +679,24 @@
         if (toggleBtn) toggleBtn.innerText = lang === 'zh-CN' ? 'English' : '中文';
         document.documentElement.lang = lang === 'zh-CN' ? 'zh-CN' : 'en';
       }
+
       function toggleLanguage() { setLanguage(currentLang === 'zh-CN' ? 'en' : 'zh-CN'); }
       document.getElementById('langToggleBtn').addEventListener('click', toggleLanguage);
       setLanguage('zh-CN');
+
+      // 个人照片上传逻辑
+      const photoInput = document.getElementById('photoUpload');
+      const profileImg = document.getElementById('profilePhoto');
+      const uploadBtn = document.getElementById('uploadPhotoBtn');
+      uploadBtn.addEventListener('click', () => photoInput.click());
+      photoInput.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file && (file.type === 'image/jpeg' || file.type === 'image/png' || file.type === 'image/jpg')) {
+          const reader = new FileReader();
+          reader.onload = function(ev) { profileImg.src = ev.target.result; };
+          reader.readAsDataURL(file);
+        } else { alert('请上传 JPG 或 PNG 格式照片'); }
+      });
     </script>
   </body>
 </html>
