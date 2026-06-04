@@ -178,18 +178,6 @@
       box-shadow: var(--shadow);
       background: #dfece6;
     }
-    .upload-btn {
-      background: var(--green);
-      color: white;
-      border: none;
-      border-radius: 30px;
-      padding: 6px 14px;
-      font-size: 0.75rem;
-      cursor: pointer;
-    }
-    .upload-btn:hover {
-      background: #1a4f42;
-    }
 
     section {
       padding: 72px 0;
@@ -309,7 +297,6 @@
       color: #3a4e47;
       margin-bottom: 5px;
     }
-    /* 作者加粗样式 */
     .pub-authors .self-bold {
       font-weight: 800;
       color: #1a5c4a;
@@ -431,9 +418,8 @@
           </div>
         </div>
         <aside class="portrait-panel">
-          <img class="circle-photo" id="profilePhoto" src="https://via.placeholder.com/280x280?text=Upload+Photo" alt="Profile Photo">
-          <input type="file" id="photoUpload" accept="image/jpeg,image/png,image/jpg" style="display: none;" />
-          <button class="upload-btn" id="uploadPhotoBtn" data-i18n="upload_photo">上传照片</button>
+          <!-- 请将照片文件命名为 profile.jpg 并放在 assets 文件夹下 -->
+          <img class="circle-photo" src="assets/profile.jpg" alt="Deng Zhao">
         </aside>
       </div>
     </section>
@@ -464,7 +450,7 @@
       </div>
     </section>
 
-    <!-- 论文列表: Deng Zhao 加粗，通讯作者 Zhangbing Zhou 只加星号不加粗 -->
+    <!-- 论文列表 -->
     <section id="publications">
       <div class="section-inner">
         <div class="section-heading">
@@ -526,7 +512,7 @@
       'zh-CN': {
         brand_name: '赵登', nav_about: '关于', nav_research: '研究', nav_publications: '论文', nav_services: '服务',
         name_title: '赵登', bio_lead: '副教授，中国地质大学（北京）人工智能学院。',
-        email_btn: '邮箱', cugb_btn: '地大主页', gs_btn: '谷歌学术', upload_photo: '上传照片',
+        email_btn: '邮箱', cugb_btn: '地大主页', gs_btn: '谷歌学术',
         research_title_main: '研究兴趣', research_desc: '物联网、服务计算与人工智能。主要研究可信智能服务，尤其关注物联网与边缘服务系统在不确定性下的监控、自适应及弹性评估。',
         research_card1_title: '物联网服务监控', research_card1_desc: '基于时序逻辑的形式化规约与运行时监控，保障边缘服务可靠性。',
         tag_stl: '信号时序逻辑', tag_edge: '边缘服务',
@@ -541,7 +527,7 @@
       en: {
         brand_name: 'Deng Zhao', nav_about: 'About', nav_research: 'Research', nav_publications: 'Publications', nav_services: 'Services',
         name_title: 'Deng Zhao', bio_lead: 'Associate Professor, School of Artificial Intelligence, China University of Geosciences (Beijing).',
-        email_btn: 'Email', cugb_btn: 'CUGB Profile', gs_btn: 'Google Scholar', upload_photo: 'Upload Photo',
+        email_btn: 'Email', cugb_btn: 'CUGB Profile', gs_btn: 'Google Scholar',
         research_title_main: 'Research Interests', research_desc: 'IoT, service computing, and AI. Dependable intelligent services, monitoring, adaptation, resilience in IoT-edge systems.',
         research_card1_title: 'IoT Service Monitoring', research_card1_desc: 'Formal specification and runtime monitoring for composite services.',
         tag_stl: 'Signal Temporal Logic', tag_edge: 'Edge Services',
@@ -575,20 +561,6 @@
     function toggleLanguage() { setLanguage(currentLang === 'zh-CN' ? 'en' : 'zh-CN'); }
     document.getElementById('langToggleBtn').addEventListener('click', toggleLanguage);
     setLanguage('zh-CN');
-
-    // 照片上传
-    const photoInput = document.getElementById('photoUpload');
-    const profileImg = document.getElementById('profilePhoto');
-    const uploadBtn = document.getElementById('uploadPhotoBtn');
-    uploadBtn.addEventListener('click', () => photoInput.click());
-    photoInput.addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (file && (file.type === 'image/jpeg' || file.type === 'image/png' || file.type === 'image/jpg')) {
-        const reader = new FileReader();
-        reader.onload = (ev) => { profileImg.src = ev.target.result; };
-        reader.readAsDataURL(file);
-      } else { alert('请上传 JPG 或 PNG 格式照片'); }
-    });
   </script>
 </body>
 </html>
