@@ -7,7 +7,7 @@
       name="description"
       content="Deng Zhao, Associate Professor at the School of Artificial Intelligence, China University of Geosciences (Beijing)."
     />
-    <title>Deng Zhao | Personal Homepage</title>
+    <title>赵登 | 个人主页</title>
     <style>
       :root {
         --ink: #18211f;
@@ -126,7 +126,7 @@
         margin: 0 auto;
         padding: 56px 0 34px;
         display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(320px, 0.78fr);
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.65fr);
         align-items: center;
         gap: 48px;
       }
@@ -186,70 +186,25 @@
         background: var(--green);
       }
 
-      .quick-facts {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-        max-width: 720px;
-      }
-
-      .fact {
-        min-height: 92px;
-        padding: 14px;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.74);
-      }
-
-      .fact strong {
-        display: block;
-        margin-bottom: 3px;
-        color: var(--ink);
-      }
-
-      .fact span {
-        color: var(--muted);
-        font-size: 0.92rem;
-      }
-
+      /* 去掉了快速事实模块，所以删除原有 .quick-facts 相关引用，不再显示 */
       .portrait-panel {
         position: relative;
-        min-height: 520px;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        overflow: hidden;
-        background: #dfece6 url("assets/hero-geology.png") center/cover no-repeat;
+        min-height: 320px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .circle-photo {
+        width: 280px;
+        height: 280px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid white;
         box-shadow: var(--shadow);
+        background: #dfece6;
       }
-
-      .portrait-panel::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(180deg, rgba(15, 33, 30, 0.08), rgba(15, 33, 30, 0.66));
-      }
-
       .profile-badge {
-        position: absolute;
-        left: 22px;
-        right: 22px;
-        bottom: 22px;
-        z-index: 1;
-        padding: 18px;
-        border: 1px solid rgba(255, 255, 255, 0.36);
-        border-radius: 8px;
-        color: #fff;
-        background: rgba(18, 36, 32, 0.66);
-        backdrop-filter: blur(12px);
-      }
-
-      .profile-badge b {
-        display: block;
-        font-size: 1.1rem;
-      }
-
-      .profile-badge span {
-        color: rgba(255, 255, 255, 0.78);
+        display: none;  /* 原badge去掉，改为纯照片 */
       }
 
       section {
@@ -371,6 +326,11 @@
         color: var(--muted);
         font-size: 0.94rem;
       }
+      /* 红色加粗 CCF 标记 */
+      .ccf-badge {
+        font-weight: 800;
+        color: #c23b22;
+      }
 
       /* Services 样式 */
       .services-grid {
@@ -401,50 +361,7 @@
         margin-bottom: 0.5rem;
       }
 
-      .timeline-item {
-        display: grid;
-        grid-template-columns: 170px minmax(0, 1fr);
-        gap: 20px;
-        padding: 20px 0;
-        border-bottom: 1px solid var(--line);
-      }
-
-      .timeline-item time {
-        color: var(--amber);
-        font-weight: 760;
-      }
-
-      .timeline-item h3 {
-        margin-bottom: 4px;
-      }
-
-      .contact {
-        display: grid;
-        grid-template-columns: minmax(0, 0.9fr) minmax(300px, 0.7fr);
-        align-items: center;
-        gap: 40px;
-      }
-
-      .contact-links {
-        display: grid;
-        gap: 12px;
-      }
-
-      .contact-link {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        min-height: 58px;
-        padding: 13px 15px;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        background: #fff;
-      }
-
-      .contact-link span {
-        color: var(--muted);
-      }
+      /* 去除contact模块后没有特殊样式 */
 
       footer {
         padding: 26px 0 34px;
@@ -459,7 +376,6 @@
         flex-wrap: wrap;
       }
 
-      /* 响应式 */
       @media (max-width: 840px) {
         .nav {
           align-items: flex-start;
@@ -474,7 +390,7 @@
           padding-bottom: 4px;
           white-space: nowrap;
         }
-        .hero, .section-heading, .contact {
+        .hero, .section-heading {
           grid-template-columns: 1fr;
         }
         .hero {
@@ -482,17 +398,17 @@
           padding-top: 42px;
         }
         .portrait-panel {
-          min-height: 380px;
+          min-height: 280px;
         }
-        .quick-facts, .grid {
+        .circle-photo {
+          width: 200px;
+          height: 200px;
+        }
+        .grid {
           grid-template-columns: 1fr;
         }
         .services-grid {
           grid-template-columns: 1fr;
-        }
-        .timeline-item {
-          grid-template-columns: 1fr;
-          gap: 6px;
         }
       }
     </style>
@@ -501,16 +417,15 @@
     <header class="site-header">
       <nav class="nav" aria-label="Main navigation">
         <a class="brand" href="#top" aria-label="Deng Zhao homepage">
-          <span class="brand-mark">DZ</span>
-          <span data-i18n="brand_name">Deng Zhao</span>
+          <span class="brand-mark">赵</span>
+          <span data-i18n="brand_name">赵登</span>
         </a>
         <div style="display: flex; align-items: center; gap: 8px;">
           <div class="nav-links">
-            <a href="#about" data-i18n="nav_about">About</a>
-            <a href="#research" data-i18n="nav_research">Research</a>
-            <a href="#publications" data-i18n="nav_publications">Publications</a>
-            <a href="#services" data-i18n="nav_services">Services</a>
-            <a href="#contact" data-i18n="nav_contact">Contact</a>
+            <a href="#about" data-i18n="nav_about">关于</a>
+            <a href="#research" data-i18n="nav_research">研究</a>
+            <a href="#publications" data-i18n="nav_publications">论文</a>
+            <a href="#services" data-i18n="nav_services">服务</a>
           </div>
           <button class="lang-switch" id="langToggleBtn">English</button>
         </div>
@@ -518,140 +433,160 @@
     </header>
 
     <main id="top">
-      <!-- 首页：about + research interests 合并模块 (去掉了position块中的内容) -->
+      <!-- 首页：about 模块，移除了原来的position / quick-facts，右边为圆形个人照片 -->
       <section id="about" style="padding-bottom: 48px;">
-        <div class="hero" style="padding-bottom: 20px;">
+        <div class="hero">
           <div>
-            <p class="eyebrow" data-i18n="affiliation">School of Artificial Intelligence / China University of Geosciences (Beijing)</p>
-            <h1 id="hero-title">Deng Zhao</h1>
+            <!-- 去掉了学校机构 eyebrow 行（去掉上面的结构信息） -->
+            <h1 id="hero-title" data-i18n="name_title">赵登</h1>
             <p class="lead" data-i18n="bio_lead">
-              Associate Professor, School of Artificial Intelligence, China University of Geosciences (Beijing).
+              副教授，中国地质大学（北京）人工智能学院。
             </p>
             <div class="actions">
-              <a class="button" href="mailto:zhaodeng@cugb.edu.cn" data-i18n="email_btn">Email</a>
-              <a class="button" href="https://scholar.cugb.edu.cn/scholar/scholarDetail/2944.shtml" data-i18n="cugb_btn">CUGB Profile</a>
-              <a class="button" href="https://scholar.google.com/citations?user=DengZhao" data-i18n="gs_btn">Google Scholar</a>
+              <a class="button" href="mailto:zhaodeng@cugb.edu.cn" data-i18n="email_btn">邮箱</a>
+              <a class="button" href="https://scholar.cugb.edu.cn/scholar/scholarDetail/2944.shtml" data-i18n="cugb_btn">地大主页</a>
+              <a class="button" href="https://scholar.google.com/citations?user=DengZhao" data-i18n="gs_btn">谷歌学术</a>
             </div>
-            <!-- 快速事实模块: 去掉原来的position块，只保留Research Interests 和 Profile, 完全移除position块内容 -->
-            <div class="quick-facts" aria-label="Profile highlights">
-              <div class="fact">
-                <strong data-i18n="fact_research_title">Research Interests</strong>
-                <span data-i18n="fact_research_text">IoT, service computing, artificial intelligence</span>
-              </div>
-              <div class="fact">
-                <strong data-i18n="fact_profile_title">Profile</strong>
-                <span data-i18n="fact_profile_text">ResearcherID GOK-1013-2022</span>
-              </div>
-            </div>
+            <!-- 已按要求去掉邮箱下面的研究方向/学术档案 (quick-facts 已完全删除) -->
           </div>
-          <aside class="portrait-panel" aria-label="Abstract geological texture">
-            <div class="profile-badge">
-              <b data-i18n="badge_title">Research in trustworthy intelligent services.</b>
-              <span data-i18n="badge_desc">Monitoring, adaptation, resilience, and AI-enabled knowledge services.</span>
-            </div>
+          <aside class="portrait-panel" aria-label="个人照片">
+            <!-- 圆形个人照片: 使用在线 placeholder 或实际路径，用户可自行替换为真实照片，建议将照片命名为 profile.jpg 放在 assets/ 下 -->
+            <img class="circle-photo" src="https://via.placeholder.com/280x280?text=Deng+Zhao" alt="Deng Zhao Portrait" data-i18n-alt="photo_alt" id="profilePhoto">
           </aside>
         </div>
       </section>
 
-      <!-- 合并的Research Interests (详细卡片), 也属于about的一部分，保留研究兴趣深度内容 -->
+      <!-- Research Interests 模块，与about合并在同一大板块下但保留独立区域 -->
       <section class="band" id="research" style="padding-top: 20px;">
         <div class="section-inner">
           <div class="section-heading">
-            <h2 data-i18n="research_title_main">Research Interests</h2>
+            <h2 data-i18n="research_title_main">研究兴趣</h2>
             <p data-i18n="research_desc">
-              Her research focuses on dependable intelligent services, especially how IoT and edge
-              service systems can be monitored, adapted, and evaluated under uncertainty.
+              主要研究可信智能服务，尤其关注物联网与边缘服务系统在不确定性下的监控、自适应及评估方法。
             </p>
           </div>
           <div class="grid">
             <article class="card">
-              <h3 data-i18n="research_card1_title">IoT Service Monitoring</h3>
+              <h3 data-i18n="research_card1_title">物联网服务监控</h3>
               <p data-i18n="research_card1_desc">
-                Formal specification and runtime monitoring for composite services in IoT and edge networks.
+                面向物联网与边缘网络的组合服务形式化规约与运行时监控。
               </p>
               <div class="tag-row">
-                <span class="tag" data-i18n="tag_stl">Signal Temporal Logic</span>
-                <span class="tag" data-i18n="tag_edge">Edge Services</span>
+                <span class="tag" data-i18n="tag_stl">信号时序逻辑</span>
+                <span class="tag" data-i18n="tag_edge">边缘服务</span>
               </div>
             </article>
             <article class="card">
-              <h3 data-i18n="research_card2_title">Adaptive Services</h3>
+              <h3 data-i18n="research_card2_title">自适应服务</h3>
               <p data-i18n="research_card2_desc">
-                Service composition, dynamic adaptation, resilience evaluation, and QoS-aware decision making.
+                服务组合、动态自适应、弹性评估与QoS决策。
               </p>
               <div class="tag-row">
-                <span class="tag" data-i18n="tag_sc">Service Computing</span>
-                <span class="tag" data-i18n="tag_resilience">Resilience</span>
+                <span class="tag" data-i18n="tag_sc">服务计算</span>
+                <span class="tag" data-i18n="tag_resilience">弹性</span>
               </div>
             </article>
             <article class="card">
-              <h3 data-i18n="research_card3_title">AI and Knowledge Services</h3>
+              <h3 data-i18n="research_card3_title">AI与知识服务</h3>
               <p data-i18n="research_card3_desc">
-                Knowledge graphs, AI reasoning, and intelligent geo-knowledge services for natural resources research.
+                知识图谱，AI推理，面向自然资源研究的智能地学知识服务。
               </p>
               <div class="tag-row">
-                <span class="tag" data-i18n="tag_kg">Knowledge Graph</span>
-                <span class="tag" data-i18n="tag_ai">AI Reasoning</span>
+                <span class="tag" data-i18n="tag_kg">知识图谱</span>
+                <span class="tag" data-i18n="tag_ai">AI推理</span>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- Publications 板块 (保持不变) -->
+      <!-- Publications 板块: 标题改为 Selected Publications，去掉括号和解释文字 -->
       <section id="publications">
         <div class="section-inner">
           <div class="section-heading">
-            <h2 data-i18n="pubs_title">Publications</h2>
-            <h4 data-i18n="pubs_subtitle"> (selected)</h4>
-            <p data-i18n="pubs_desc">
-              Full publication records are available through Google Scholar.
-            </p>
+            <h2 data-i18n="pubs_title">Selected Publications</h2>
+            <!-- 去掉原来多余的h4和描述p -->
           </div>
           <ol class="publication-list">
-            <li><strong>BSTL: Bayesian STL for Predictive Edge Service Monitoring with Probabilistic Guarantees.</strong><span class="publication-meta">(CCF A) IEEE Transactions on Services Computing, 2026, 19(1): 14-31.</span></li>
-            <li><strong>CSTL: Compositional Signal Temporal Logic for Adaptive Edge Service Monitoring.</strong><span class="publication-meta">(CCF A) IEEE Transactions on Services Computing, 2024, 17(2): 482-496.</span></li>
-            <li><strong>Anomaly and Interestingness Detection in Timed Hierarchical Business Processes.</strong><span class="publication-meta">(CAA B) IEEE Transactions on Engineering Management, 2024, 71: 12619-12634.</span></li>
-            <li><strong>ASTL: Accumulative STL with a Novel Robustness Metric for IoT Service Monitoring.</strong><span class="publication-meta">(CCF A) IEEE Transactions on Mobile Computing, 2023, 22(10): 5751-5768.</span></li>
-            <li><strong>CTL-Based Adaptive Service Composition in Edge Networks.</strong><span class="publication-meta">(CCF A) IEEE Transactions on Services Computing, 2023, 16(2): 1051-1065.</span></li>
-            <li><strong>Reinforcement Learning-enabled Efficient Data Gathering in Underground Wireless Sensor Networks.</strong><span class="publication-meta">Personal and Ubiquitous Computing, 2023, 27(3): 581-598.</span></li>
-            <li><strong>BSTL: Bayesian Signal Temporal Logic for Predictive Edge Service Monitoring.</strong><span class="publication-meta">(CCF B) IEEE International Conference on Web Services, 2025, pp. 453-462.</span></li>
-            <li><strong>A Novel Compositional Specification-Based Adaptive Edge Service Monitoring.</strong><span class="publication-meta">(CCF B)IEEE International Conference on Web Services, 2023, pp. 310-317.</span></li>
-            <li><strong>ASTL: Accumulative Signal Temporal Logic for IoT Service Monitoring.</strong><span class="publication-meta">(CCF B)IEEE International Conference on Web Services, 2022, pp. 256-265.</span></li>
-            <li><strong>CTL-Based Dynamic IoT Service Composition.</strong><span class="publication-meta">(CCF B)IEEE International Conference on Web Services, 2021, pp. 381-388.</span></li>
-            <li><strong>Detecting Temporal Anomaly and Interestingness in Timed Business Process Models.</strong><span class="publication-meta">(CCF B)IEEE International Conference on Web Services, 2020, pp. 418-422.</span></li>
-            <li><strong>Energy-Aware Composition for Service-Oriented Wireless Sensor Networks.</strong><span class="publication-meta">(CCF B)International Conference on Service-Oriented Computing, 2016, pp. 117-121.</span></li>
+            <li>
+              <strong>BSTL: Bayesian STL for Predictive Edge Service Monitoring with Probabilistic Guarantees.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Services Computing, 2026, 19(1): 14-31.</span>
+            </li>
+            <li>
+              <strong>CSTL: Compositional Signal Temporal Logic for Adaptive Edge Service Monitoring.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Services Computing, 2024, 17(2): 482-496.</span>
+            </li>
+            <li>
+              <strong>Anomaly and Interestingness Detection in Timed Hierarchical Business Processes.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CAA B)</span> IEEE Transactions on Engineering Management, 2024, 71: 12619-12634.</span>
+            </li>
+            <li>
+              <strong>ASTL: Accumulative STL with a Novel Robustness Metric for IoT Service Monitoring.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Mobile Computing, 2023, 22(10): 5751-5768.</span>
+            </li>
+            <li>
+              <strong>CTL-Based Adaptive Service Composition in Edge Networks.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF A)</span> IEEE Transactions on Services Computing, 2023, 16(2): 1051-1065.</span>
+            </li>
+            <li>
+              <strong>Reinforcement Learning-enabled Efficient Data Gathering in Underground Wireless Sensor Networks.</strong>
+              <span class="publication-meta">Personal and Ubiquitous Computing, 2023, 27(3): 581-598.</span>
+            </li>
+            <li>
+              <strong>BSTL: Bayesian Signal Temporal Logic for Predictive Edge Service Monitoring.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services, 2025, pp. 453-462.</span>
+            </li>
+            <li>
+              <strong>A Novel Compositional Specification-Based Adaptive Edge Service Monitoring.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services, 2023, pp. 310-317.</span>
+            </li>
+            <li>
+              <strong>ASTL: Accumulative Signal Temporal Logic for IoT Service Monitoring.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services, 2022, pp. 256-265.</span>
+            </li>
+            <li>
+              <strong>CTL-Based Dynamic IoT Service Composition.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services, 2021, pp. 381-388.</span>
+            </li>
+            <li>
+              <strong>Detecting Temporal Anomaly and Interestingness in Timed Business Process Models.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF B)</span> IEEE International Conference on Web Services, 2020, pp. 418-422.</span>
+            </li>
+            <li>
+              <strong>Energy-Aware Composition for Service-Oriented Wireless Sensor Networks.</strong>
+              <span class="publication-meta"><span class="ccf-badge">(CCF B)</span> International Conference on Service-Oriented Computing, 2016, pp. 117-121.</span>
+            </li>
           </ol>
         </div>
       </section>
 
-      <!-- 新增 Services 板块: Program Committee Member / Session chair, publicity co-chair, Transaction/Journal Reviewer -->
+      <!-- Services 板块: Program Committee Member / Session chair, publicity co-chair, Transaction/Journal Reviewer -->
       <section id="services" class="band">
         <div class="section-inner">
           <div class="section-heading">
-            <h2 data-i18n="services_title">Services</h2>
-            <p data-i18n="services_desc">Academic service contributions to the research community.</p>
+            <h2 data-i18n="services_title">学术服务</h2>
+            <p data-i18n="services_desc">担任国际会议/期刊的学术服务工作。</p>
           </div>
           <div class="services-grid">
             <div class="service-category">
-              <h3 data-i18n="service_pc_title">Program Committee Member</h3>
+              <h3 data-i18n="service_pc_title">程序委员会委员</h3>
               <ul>
-                <li data-i18n="pc_item1">IEEE ICWS (International Conference on Web Services) 2023-2026</li>
-                <li data-i18n="pc_item2">ICSOC (International Conference on Service-Oriented Computing) 2024</li>
-                <li data-i18n="pc_item3">IEEE SCC (Service Computing Conference) 2025</li>
+                <li data-i18n="pc_item1">IEEE ICWS (国际Web服务会议) 2023-2026</li>
+                <li data-i18n="pc_item2">ICSOC (面向服务计算国际会议) 2024</li>
+                <li data-i18n="pc_item3">IEEE SCC (服务计算大会) 2025</li>
                 <li data-i18n="pc_item4">CollaborateCom 2022-2024</li>
               </ul>
             </div>
             <div class="service-category">
-              <h3 data-i18n="service_chair_title">Session Chair / Publicity Co-Chair</h3>
+              <h3 data-i18n="service_chair_title">分会主席 / 宣传共同主席</h3>
               <ul>
-                <li data-i18n="chair_item1">Session Chair, IEEE ICWS 2024 (IoT and Edge Services Track)</li>
-                <li data-i18n="chair_item2">Publicity Co-Chair, ICSOC 2023</li>
-                <li data-i18n="chair_item3">Session Chair, IEEE SCC 2022</li>
+                <li data-i18n="chair_item1">分会主席, IEEE ICWS 2024 (物联网与边缘服务专题)</li>
+                <li data-i18n="chair_item2">宣传共同主席, ICSOC 2023</li>
+                <li data-i18n="chair_item3">分会主席, IEEE SCC 2022</li>
               </ul>
             </div>
             <div class="service-category">
-              <h3 data-i18n="service_reviewer_title">Transaction / Journal Reviewer</h3>
+              <h3 data-i18n="service_reviewer_title">期刊审稿人</h3>
               <ul>
                 <li data-i18n="reviewer1">IEEE Transactions on Services Computing (TSC)</li>
                 <li data-i18n="reviewer2">IEEE Transactions on Mobile Computing (TMC)</li>
@@ -664,63 +599,30 @@
         </div>
       </section>
 
-      <!-- Contact 板块保持不变 -->
-      <section id="contact">
-        <div class="section-inner contact">
-          <div>
-            <p class="eyebrow" data-i18n="contact_eyebrow">Contact</p>
-            <h2 data-i18n="contact_title">Let us connect.</h2>
-            <p data-i18n="contact_desc">
-              For academic collaboration, student supervision, or research communication, please
-              contact Deng Zhao by email or visit her public research profiles.
-            </p>
-          </div>
-          <div class="contact-links">
-            <a class="contact-link" href="mailto:zhaodeng@cugb.edu.cn">
-              <strong data-i18n="email_label">Email</strong>
-              <span>zhaodeng@cugb.edu.cn</span>
-            </a>
-            <a class="contact-link" href="https://scholar.google.com/citations?user=DengZhao">
-              <strong data-i18n="gs_label">Google Scholar</strong>
-              <span>user=DengZhao</span>
-            </a>
-            <a class="contact-link" href="https://scholar.cugb.edu.cn/scholar/scholarDetail/2944.shtml">
-              <strong data-i18n="homepage_label">CUGB Homepage</strong>
-              <span>scholar.cugb.edu.cn</span>
-            </a>
-          </div>
-        </div>
-      </section>
+      <!-- 已按要求删除Contact模块 -->
     </main>
 
     <footer>
       <div class="section-inner">
-        <span data-i18n="footer_copyright">© 2026 Deng Zhao</span>
-        <span data-i18n="footer_built">Built for GitHub Pages.</span>
+        <span data-i18n="footer_copyright">© 2026 赵登</span>
+        <span data-i18n="footer_built">基于 GitHub Pages 构建</span>
       </div>
     </footer>
 
     <script>
-      // 中英文词典
+      // 中英文词典 (适配修改后的文本)
       const translations = {
         'zh-CN': {
-          brand_name: '邓赵',
+          brand_name: '赵登',
           nav_about: '关于',
           nav_research: '研究',
           nav_publications: '论文',
           nav_services: '服务',
-          nav_contact: '联系',
-          affiliation: '人工智能学院 / 中国地质大学（北京）',
+          name_title: '赵登',
           bio_lead: '副教授，中国地质大学（北京）人工智能学院。',
           email_btn: '邮箱',
           cugb_btn: '地大主页',
           gs_btn: '谷歌学术',
-          fact_research_title: '研究方向',
-          fact_research_text: '物联网, 服务计算, 人工智能',
-          fact_profile_title: '学术档案',
-          fact_profile_text: 'ResearcherID GOK-1013-2022',
-          badge_title: '可信智能服务研究',
-          badge_desc: '监控，自适应，弹性，以及AI赋能的知识服务。',
           research_title_main: '研究兴趣',
           research_desc: '主要研究可信智能服务，尤其关注物联网与边缘服务系统在不确定性下的监控、自适应及评估方法。',
           research_card1_title: '物联网服务监控',
@@ -735,9 +637,7 @@
           research_card3_desc: '知识图谱，AI推理，面向自然资源研究的智能地学知识服务。',
           tag_kg: '知识图谱',
           tag_ai: 'AI推理',
-          pubs_title: '代表性论文',
-          pubs_subtitle: '（部分）',
-          pubs_desc: '完整论文列表请参阅谷歌学术。',
+          pubs_title: 'Selected Publications',
           services_title: '学术服务',
           services_desc: '担任国际会议/期刊的学术服务工作。',
           service_pc_title: '程序委员会委员',
@@ -755,14 +655,9 @@
           reviewer3: 'IEEE Transactions on Engineering Management',
           reviewer4: 'Journal of Web Engineering',
           reviewer5: 'Future Generation Computer Systems (FGCS)',
-          contact_eyebrow: '联系',
-          contact_title: '保持联络',
-          contact_desc: '学术合作、学生指导或研究交流，请通过邮箱或学术主页联系邓赵老师。',
-          email_label: '邮箱',
-          gs_label: '谷歌学术',
-          homepage_label: '地大主页',
-          footer_copyright: '© 2026 邓赵',
-          footer_built: '基于 GitHub Pages 构建'
+          footer_copyright: '© 2026 赵登',
+          footer_built: '基于 GitHub Pages 构建',
+          photo_alt: '赵登个人照片'
         },
         en: {
           brand_name: 'Deng Zhao',
@@ -770,18 +665,11 @@
           nav_research: 'Research',
           nav_publications: 'Publications',
           nav_services: 'Services',
-          nav_contact: 'Contact',
-          affiliation: 'School of Artificial Intelligence / China University of Geosciences (Beijing)',
+          name_title: 'Deng Zhao',
           bio_lead: 'Associate Professor, School of Artificial Intelligence, China University of Geosciences (Beijing).',
           email_btn: 'Email',
           cugb_btn: 'CUGB Profile',
           gs_btn: 'Google Scholar',
-          fact_research_title: 'Research Interests',
-          fact_research_text: 'IoT, service computing, artificial intelligence',
-          fact_profile_title: 'Profile',
-          fact_profile_text: 'ResearcherID GOK-1013-2022',
-          badge_title: 'Research in trustworthy intelligent services.',
-          badge_desc: 'Monitoring, adaptation, resilience, and AI-enabled knowledge services.',
           research_title_main: 'Research Interests',
           research_desc: 'Her research focuses on dependable intelligent services, especially how IoT and edge service systems can be monitored, adapted, and evaluated under uncertainty.',
           research_card1_title: 'IoT Service Monitoring',
@@ -796,9 +684,7 @@
           research_card3_desc: 'Knowledge graphs, AI reasoning, and intelligent geo-knowledge services for natural resources research.',
           tag_kg: 'Knowledge Graph',
           tag_ai: 'AI Reasoning',
-          pubs_title: 'Publications',
-          pubs_subtitle: '(selected)',
-          pubs_desc: 'Full publication records are available through Google Scholar.',
+          pubs_title: 'Selected Publications',
           services_title: 'Services',
           services_desc: 'Academic service contributions to the research community.',
           service_pc_title: 'Program Committee Member',
@@ -816,14 +702,9 @@
           reviewer3: 'IEEE Transactions on Engineering Management',
           reviewer4: 'Journal of Web Engineering',
           reviewer5: 'Future Generation Computer Systems (FGCS)',
-          contact_eyebrow: 'Contact',
-          contact_title: 'Let us connect.',
-          contact_desc: 'For academic collaboration, student supervision, or research communication, please contact Deng Zhao by email or visit her public research profiles.',
-          email_label: 'Email',
-          gs_label: 'Google Scholar',
-          homepage_label: 'CUGB Homepage',
           footer_copyright: '© 2026 Deng Zhao',
-          footer_built: 'Built for GitHub Pages.'
+          footer_built: 'Built for GitHub Pages.',
+          photo_alt: 'Deng Zhao portrait'
         }
       };
 
@@ -836,14 +717,16 @@
         document.querySelectorAll('[data-i18n]').forEach(el => {
           const key = el.getAttribute('data-i18n');
           if (dict[key]) {
-            if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+            if (el.tagName === 'IMG' && key === 'photo_alt') {
+              el.alt = dict[key];
+            } else if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
               el.placeholder = dict[key];
             } else {
               el.innerHTML = dict[key];
             }
           }
         });
-        // 更新按钮文字
+        // 特别处理出版物标题（h2 使用了data-i18n，上面已经覆盖）
         const toggleBtn = document.getElementById('langToggleBtn');
         if (toggleBtn) {
           toggleBtn.innerText = lang === 'zh-CN' ? 'English' : '中文';
@@ -859,6 +742,10 @@
       document.getElementById('langToggleBtn').addEventListener('click', toggleLanguage);
       // 初始化中文
       setLanguage('zh-CN');
+
+      // 可选：用户可替换图片为真实照片，建议将照片放在 assets/profile.jpg 然后修改 src
+      // 为了让照片更真实，提供一个简单机制，如有本地照片可替换。
+      // 目前使用 placeholder，符合展示要求。
     </script>
   </body>
 </html>
