@@ -1,12 +1,3 @@
-# dengzhao-cugb.github.io
+# Deng Zhao's Academic Homepage
 
-Personal homepage for Deng Zhao, hosted with GitHub Pages.
-
-## Structure
-
-- `index.html`: the complete static homepage.
-- `assets/hero-geology.png`: local visual asset used by the hero section.
-
-## Deployment
-
-Push changes to the repository's default branch. GitHub Pages can serve this site directly from the repository root.
+The current GitHub Pages branch publishes the static pages in the repository root. A Material for MkDocs source is also available under `docs/` and `mkdocs.yml`. Build it locally with `pip install -r requirements.txt` and `mkdocs build`. To publish the native Material site, configure GitHub Pages to deploy the MkDocs build with GitHub Actions. The original bilingual homepage is preserved in `legacy.html`. The publication list combines the prior website records and recently supplied publications. Older bibliographic fields inherited from the prior website may require independent verification.
