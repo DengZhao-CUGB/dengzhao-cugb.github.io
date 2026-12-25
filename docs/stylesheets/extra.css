@@ -2,3 +2,5 @@
 .ccf-rank .award-link,.ccf-rank .award-link:visited{color:inherit;font-weight:inherit}
 
 .md-typeset .paper-highlight{font-size:.7rem;line-height:1.4;margin:.1rem 0 0}.md-typeset .paper-title a{font-weight:inherit}
+
+.md-typeset .achievement-list li{margin-bottom:.4rem;line-height:1.45}.md-typeset .achievement-details{margin-top:.1rem;overflow-wrap:anywhere}

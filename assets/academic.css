@@ -14,3 +14,5 @@ footer{background:#252525;color:#ddd;font-size:13px;padding:15px 24px}footer div
 .ccf-rank .award-link,.ccf-rank .award-link:visited{color:inherit;font-weight:inherit}
 
 .paper-highlight{font-size:14px;line-height:1.4;margin:2px 0 0}.paper-title a{font-weight:inherit}
+
+.achievement-list{margin:5px 0 11px;padding-left:21px}.achievement-list li{margin:0 0 8px;line-height:1.45}.achievement-details{margin-top:2px;font-size:15px;overflow-wrap:anywhere}
