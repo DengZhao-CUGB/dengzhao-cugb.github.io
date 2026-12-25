@@ -1,1 +1,3 @@
 .profile{text-align:center;margin:0 auto 1.4rem}.profile .portrait{width:150px;height:150px;border-radius:50%;object-fit:cover}.profile .name{font-size:1.55rem;font-weight:500;margin:.4rem 0 .3rem}.md-typeset li{margin-bottom:.85em}
+
+.md-sidebar--primary{display:none}.ccf-rank{color:#c62828;font-weight:700}[data-md-color-scheme=slate] .ccf-rank{color:#ff7777}

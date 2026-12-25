@@ -5,17 +5,14 @@ copyright: Copyright &copy; 2026 Deng Zhao
 use_directory_urls: true
 nav:
   - Home: index.md
-  - Academic Services: academicservices.md
-  - CV: biography.md
-  - Publications: publications_type.md
-  - Group: group.md
-  - Misc: miscellaneous.md
 theme:
   name: material
   language: en
   logo: assets/logo.svg
+  font:
+    text: Roboto
+    code: Roboto Mono
   features:
-    - navigation.tabs
     - navigation.top
     - search.suggest
     - search.highlight
@@ -38,6 +35,9 @@ markdown_extensions:
   - admonition
   - attr_list
   - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - toc:
       permalink: true
 extra_css:
