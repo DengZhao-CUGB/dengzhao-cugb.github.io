@@ -12,3 +12,5 @@ footer{background:#252525;color:#ddd;font-size:13px;padding:15px 24px}footer div
 @media(max-width:640px){.layout{display:block;padding:22px 18px 40px}.profile-sidebar{position:static;max-height:none;overflow:visible;padding:0 0 18px;margin-bottom:20px;border-right:0;border-bottom:1px solid var(--line)}.profile-links{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:4px 13px}.sidebar-contact{max-width:340px;margin:14px auto 0}.contact{font-size:13px}.profile img{width:115px;height:115px}.profile h1{font-size:22px}.search{width:115px}header .bar{padding:8px 13px;gap:10px}header .brand{font-size:14px}h2{font-size:22px}.publications li{margin-bottom:12px}}
 
 .ccf-rank .award-link,.ccf-rank .award-link:visited{color:inherit;font-weight:inherit}
+
+.paper-highlight{font-size:14px;line-height:1.4;margin:2px 0 0}.paper-title a{font-weight:inherit}
