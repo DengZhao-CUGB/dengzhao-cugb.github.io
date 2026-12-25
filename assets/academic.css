@@ -16,3 +16,22 @@ footer{background:#252525;color:#ddd;font-size:13px;padding:15px 24px}footer div
 .paper-highlight{font-size:14px;line-height:1.4;margin:2px 0 0}.paper-title a{font-weight:inherit}
 
 .achievement-list{margin:5px 0 11px;padding-left:21px}.achievement-list li{margin:0 0 8px;line-height:1.45}.achievement-details{margin-top:2px;font-size:15px;overflow-wrap:anywhere}
+
+/* Sticky in-page contents, with room for the original fixed profile. */
+.toc-sidebar{display:none}
+@media(min-width:1001px){
+  .layout{grid-template-columns:235px minmax(0,1fr) 194px;gap:32px;max-width:1400px}
+  header .bar{max-width:1400px}footer div{max-width:1352px}
+  .search-result{right:max(24px,calc((100% - 1352px)/2))}
+  .toc-sidebar{display:block;position:sticky;top:68px;align-self:start;max-height:calc(100dvh - 86px);overflow-y:auto;scrollbar-width:thin;padding-left:14px;border-left:1px solid var(--line);font-size:14px}
+  .toc-title{font-size:15px;font-weight:700;color:var(--text);margin:4px 0 9px}
+  .toc-list{list-style:none;padding:0;margin:0}
+  .toc-list li{margin:0}
+  .page-toc a{display:block;line-height:1.38;padding:5px 7px 5px 10px;border-left:2px solid transparent;color:var(--muted);margin-left:-2px;overflow-wrap:anywhere}
+  .page-toc a:hover{color:var(--link);text-decoration:none}
+  .page-toc a.is-active{font-weight:700;color:var(--link);border-left-color:var(--link);background:var(--soft)}
+  .page-toc .toc-subsection a{padding-left:20px;font-size:13px}
+}
+@media(min-width:1001px) and (max-width:1180px){
+  .layout{grid-template-columns:195px minmax(0,1fr) 174px;gap:24px;padding-inline:20px}
+}
