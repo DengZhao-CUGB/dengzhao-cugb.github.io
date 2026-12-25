@@ -23,3 +23,5 @@
   .md-typeset .layout{grid-template-columns:195px minmax(0,1fr) 174px;gap:24px}
 }
 .md-typeset #about,.md-typeset #hiring{scroll-margin-top:4rem}
+
+.md-typeset .paper-title a,.md-typeset .paper-title a:visited{color:var(--md-default-fg-color);font-weight:400}.md-typeset .paper-title a:hover{color:var(--md-default-fg-color);text-decoration:underline}.md-typeset .paper-source{color:var(--md-typeset-a-color);font-weight:400}.md-typeset .patent-list .achievement-details{margin-top:0}

@@ -35,3 +35,6 @@ footer{background:#252525;color:#ddd;font-size:13px;padding:15px 24px}footer div
 @media(min-width:1001px) and (max-width:1180px){
   .layout{grid-template-columns:195px minmax(0,1fr) 174px;gap:24px;padding-inline:20px}
 }
+
+/* Publication links retain their targets, with black titles and blue venue names. */
+.paper-title a,.paper-title a:visited{color:var(--text);font-weight:400}.paper-title a:hover{color:var(--text);text-decoration:underline}.paper-source{color:var(--link);font-weight:400}.patent-list .patent-title{line-height:1.42}.patent-list .achievement-details{margin-top:0}
