@@ -1,180 +1,32 @@
 ---
 hide:
   - title
+  - toc
 ---
-<div class="profile" markdown="1">
 
-![Deng Zhao](assets/profile.jpg){ .portrait }
-
-<div class="name">Deng Zhao · 赵登</div>
-
-[ORCID](https://orcid.org/0000-0001-6378-5595) · [Google Scholar](https://scholar.google.com/citations?view_op=search_authors&mauthors=Deng+Zhao+China+University+of+Geosciences "Author search (personal profile not confirmed)") · [CUGB Profile](https://scholar.cugb.edu.cn/scholar/scholarDetail/2944.shtml) · [ResearchGate](https://www.researchgate.net/search/researcher?q=Deng%20Zhao%20China%20University%20of%20Geosciences "Author search (personal profile not confirmed)") · [dblp](https://dblp.org/pid/160/9547.html) · [Web of Science](https://www.webofscience.com/wos/author/search "Author search (personal profile not confirmed)") · [IEEE Xplore](https://ieeexplore.ieee.org/author/37085517327)
-
-</div>
-
-I am an Associate Professor & Ph.D. Supervisor at [the School of Artificial Intelligence](https://sai.cugb.edu.cn/), [China University of Geosciences (Beijing)](https://www.cugb.edu.cn/), Beijing, China.
-
-!!! info "Hiring"
-    We are constantly looking for self-motivated **Ph.D. and Master Students** to join our group at CUGB. If you are interested in our work and would like to join us, **please do not hesitate to send me an [email](mailto:zhaodeng@cugb.edu.cn) with or without your CV to start a conversation!**
-
-Also refer to my webpage at the China University of Geosciences (Beijing): [https://scholar.cugb.edu.cn/scholar/scholarDetail/2944.shtml](https://scholar.cugb.edu.cn/scholar/scholarDetail/2944.shtml).
-
-## Research Interests
-
-My research focuses on service computing and formal methods, particularly probabilistic predictive monitoring, service resilience, and trustworthy collaboration among intelligent services. I also investigate knowledge graphs, large language models, and multi-agent collaboration for geoscientific applications.
-
-- Service Computing and Agentic Services Computing
-- Formal Methods and Signal Temporal Logic
-- Probabilistic Predictive Monitoring and Causal Analysis
-- Adaptive Service Composition and Service Resilience
-- Large Language Models, Knowledge Graphs, and AI for Geoscience
-
-## Publications
-
-[IEEE Xplore author profile](https://ieeexplore.ieee.org/author/37085517327) · [All BibTeX](assets/bib/publications.html){ target="_blank" rel="noopener" }
-
-### Journal Articles
-
-- **Deng Zhao**, Zhangbing Zhou, Xiaoyan Meng, Xiao Xue, Ruixi Pan, Walid Gaaloul (2026)  
-  **BSTL: Bayesian STL for Predictive Edge Service Monitoring With Probabilistic Guarantee**  
-  IEEE Transactions on Services Computing (TSC), Vol. 19, No. 1, pages 14-31. <strong class="ccf-rank">(CCF A)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/11230104/)  [bib](assets/bib/Zhao2026BSTL.html){ target="_blank" rel="noopener" }
-
-- Ruixi Pan, Zhangbing Zhou, **Deng Zhao**, Feng Zhou, Walid Gaaloul (2026)  
-  **STLSC: A Novel Spatial Composite STL for Dependency-Aware IoT Service Monitoring**  
-  IEEE Transactions on Services Computing (TSC). <strong class="ccf-rank">(CCF A)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/11803178/)  [bib](assets/bib/Pan2026STLSC.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Wenbo Zhang, Shuiguang Deng, Xiao Xue, Walid Gaaloul (2024)  
-  **CSTL: Compositional Signal Temporal Logic for Adaptive Edge Service Monitoring**  
-  IEEE Transactions on Services Computing (TSC), Vol. 17, No. 2, pages 482-496. <strong class="ccf-rank">(CCF A)</strong>  
-  [paper](https://doi.org/10.1109/TSC.2024.3355133)  [bib](assets/bib/Zhao2024CSTL.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou (2024)  
-  **Anomaly and Interestingness Detection in Timed Hierarchical Business Processes**  
-  IEEE Transactions on Engineering Management (TEM), Vol. 71, pages 12619-12634.  
-  [bib](assets/bib/Existing3.html){ target="_blank" rel="noopener" }
-
-- Zhangbing Zhou, **Deng Zhao**, Wenbo Zhang, Xiao Sun, Xiao Xue (2024)  
-  **Compositional Temporal Logic for Associative Quantitative Monitoring of Composite Services**  
-  Journal of Software, Vol. 35, No. 12, pages 5419-5451.  
-  [bib](assets/bib/Existing6.html){ target="_blank" rel="noopener" }
-
-- Jiangwei Li, **Deng Zhao**, Zhensheng Shi, Lin Meng, Walid Gaaloul, Zhangbing Zhou (2024)  
-  **Energy-Efficient Online Service Migration in Edge Networks**  
-  IEEE Internet of Things Journal (IoTJ), Vol. 11, No. 18, pages 29689-29708.  
-  [paper](https://ieeexplore.ieee.org/document/10540573/)  [bib](assets/bib/Li2024EOSM.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Zhipeng Cai, Sami Yangui, Xiao Xue (2023)  
-  **ASTL: Accumulative STL With a Novel Robustness Metric for IoT Service Monitoring**  
-  IEEE Transactions on Mobile Computing (TMC), Vol. 22, No. 10, pages 5751-5768. <strong class="ccf-rank">(CCF A)</strong>  
-  [paper](https://doi.org/10.1109/TMC.2022.3179290)  [bib](assets/bib/Zhao2023ASTL.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Patrick C. K. Hung, Shuiguang Deng, Xiao Xue, Walid Gaaloul (2023)  
-  **CTL-Based Adaptive Service Composition in Edge Networks**  
-  IEEE Transactions on Services Computing (TSC), Vol. 16, No. 2, pages 1051-1065. <strong class="ccf-rank">(CCF A)</strong>  
-  [record](https://dblp.org/rec/journals/tsc/ZhaoZHDXG23.html)  [bib](assets/bib/Zhao2023CTL.html){ target="_blank" rel="noopener" }
-
-- Zhangbing Zhou, **Deng Zhao**, Gerhard Hancke, Lei Shu, Yunchuan Sun (2018)  
-  **Cache-Aware Query Optimization in Multi-application Sharing Wireless Sensor Networks**  
-  IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMC), Vol. 48, No. 3, pages 401-417.  
-  [bib](assets/bib/Existing7.html){ target="_blank" rel="noopener" }
-
-- Zhangbing Zhou, **Deng Zhao**, Lu Liu (2018)  
-  **Energy-Aware Composition for Wireless Sensor Networks as a Service**  
-  Future Generation Computer Systems (FGCS), Vol. 80, pages 299-310.  
-  [paper](https://doi.org/10.1016/j.future.2017.02.050)  [bib](assets/bib/Zhou2018Energy.html){ target="_blank" rel="noopener" }
-
-### Conference Papers
-
-- Yixuan Chen, Zhangbing Zhou, **Deng Zhao**, Jiangwei Li (2026)  
-  **JPSTL: Joint Probabilistic Signal Temporal Logic for Predictive Composition Monitoring**  
-  IEEE International Conference on Web Services (ICWS 2026). <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/11670075/)  [bib](assets/bib/Chen2026JPSTL.html){ target="_blank" rel="noopener" }
-
-- Jiangwei Li, Zhangbing Zhou, Sami Yangui, **Deng Zhao**, Yixuan Chen, Zhenjie Yu (2026)  
-  **A File-Centric Collaborative Migration Framework for Containerized Services in Edge Computing**  
-  IEEE International Conference on Web Services (ICWS 2026). <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/11670087/)  [bib](assets/bib/Li2026FileMigration.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Shuiguang Deng, Xiao Xue, Ruixi Pan, Jiangwei Li, Sami Yangui (2025)  
-  **BSTL: Bayesian Signal Temporal Logic for Predictive Edge Service Monitoring**  
-  IEEE International Conference on Web Services (ICWS 2025), pages 453-462. <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/11169700/)  [bib](assets/bib/Zhao2025BSTL.html){ target="_blank" rel="noopener" }
-
-- Jiangwei Li, Zhangbing Zhou, **Deng Zhao**, Zhensheng Shi, Lin Meng, Walid Gaaloul (2024)  
-  **Energy-Aware Service Migration in End-Edge-Cloud Collaborative Networks**  
-  IEEE International Conference on Web Services (ICWS 2024). <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/10707498/)  [bib](assets/bib/Li2024EnergyAware.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Xiao Xue, Jin Diao, Bo Liu, Walid Gaaloul (2023)  
-  **A Novel Logic-Based Adaptive Monitoring for Composite Edge Services**  
-  IEEE International Conference on Web Services (ICWS 2023), pages 310-317. <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://doi.org/10.1109/ICWS60048.2023.00050)  [bib](assets/bib/Zhao2023ICWS.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Zhipeng Cai, Teng Long, Sami Yangui, Xiao Xue (2022)  
-  **ASTL: Accumulative Signal Temporal Logic for IoT Service Monitoring**  
-  IEEE International Conference on Web Services (ICWS 2022), pages 256-265. <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://doi.org/10.1109/ICWS55610.2022.00047)  [bib](assets/bib/Zhao2022ASTL.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Xiao Xue, Zhuofeng Zhao, Walid Gaaloul, Wenbo Zhang (2021)  
-  **CTL-Based Dynamic IoT Service Composition**  
-  IEEE International Conference on Web Services (ICWS 2021), pages 381-388. <strong class="ccf-rank">(CCF B)</strong>  
-  [bib](assets/bib/Existing13.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Yasha Wang, Walid Gaaloul (2020)  
-  **Detecting Temporal Anomaly and Interestingness in Timed Business Process Models**  
-  IEEE International Conference on Web Services (ICWS 2020), pages 418-422. <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/9283990/)  [bib](assets/bib/Zhao2020Anomaly.html){ target="_blank" rel="noopener" }
-
-- Jiabei Xu, **Deng Zhao**, Zhangbing Zhou, Walid Gaaloul, Yucong Duan (2018)  
-  **Energy-Efficient WSN Service Composition for Concurrent Applications**  
-  IEEE International Conference on Web Services (ICWS 2018). <strong class="ccf-rank">(CCF B)</strong>  
-  [paper](https://ieeexplore.ieee.org/document/8456334/)  [bib](assets/bib/Xu2018WSN.html){ target="_blank" rel="noopener" }
-
-- **Deng Zhao**, Zhangbing Zhou, Yucong Duan, Patrick C.K. Hung (2016)  
-  **Energy-Aware Composition for Service-Oriented Wireless Sensor Networks**  
-  International Conference on Service-Oriented Computing (ICSOC 2016), pages 117-121. <strong class="ccf-rank">(CCF B)</strong>  
-  [bib](assets/bib/Existing15.html){ target="_blank" rel="noopener" }
-
-## Projects
-
-- NSFC Young Scientists Fund (Type C), 2025–2027.
-- Deep Earth National Major Science and Technology Projects (Sub-task), 2024–2028.
-- Deep Earth National Major Science and Technology Projects (Sub-task), 2026–2030.
-- NSFC Special Program, 2026–2027.
-
-## Academic Services
-
-### Publicity Co-Chair / Session Chair
-
-- 2025 IEEE International Conference on Web Services (ICWS), Session Chair
-- 2024 International Conference on Service-Oriented Computing (ICSOC), Publicity Co-Chair
-
-### Program Committee Member
-
-- 2026 IEEE International Conference on Web Services (ICWS)
-- 2025 IEEE International Conference on Web Services (ICWS)
-- CCF 19th International Conference on Service Science (ICSS 2026)
-- 2024 27th International Conference on Computer Supported Cooperative Work in Design (CSCWD)
-
-### Journal Reviewer
-
-- IEEE Transactions on Services Computing (TSC)
-- IEEE Transactions on Knowledge and Data Engineering (TKDE)
-- IEEE Transactions on Dependable and Secure Computing (TDSC)
-- IEEE Transactions on Information Forensics and Security (TIFS)
-- IEEE Transactions on Systems, Man, and Cybernetics (TSMC)
-- IEEE Transactions on Industrial Informatics (TII)
-- ACM Transactions on Knowledge Discovery from Data (TKDD)
-
-
-## Contact
-
-:material-email-outline: [**Email**](mailto:zhaodeng@cugb.edu.cn)  
-zhaodeng[@]cugb[DOT]edu[DOT]cn
-
-:material-map-marker-outline: [**Office**](https://sai.cugb.edu.cn/)  
-School of Artificial Intelligence  
-China University of Geosciences (Beijing)  
-Beijing, China.
+<div class="layout"><aside class="profile-sidebar" aria-label="Profile and contact"><div class="profile"><img src="assets/profile.jpg" alt="Deng Zhao" width="150" height="150"><h1>Deng Zhao · 赵登</h1><ul class="profile-links"><li><a href="https://orcid.org/0000-0001-6378-5595">ORCID</a></li><li><a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Deng+Zhao+China+University+of+Geosciences" title="Author search (personal profile not confirmed)">Google Scholar</a></li><li><a href="https://www.researchgate.net/search/researcher?q=Deng%20Zhao%20China%20University%20of%20Geosciences" title="Author search (personal profile not confirmed)">ResearchGate</a></li><li><a href="https://dblp.org/pid/160/9547.html">dblp</a></li><li><a href="https://www.webofscience.com/wos/author/search" title="Author search (personal profile not confirmed)">Web of Science</a></li><li><a href="https://ieeexplore.ieee.org/author/37085517327">IEEE Xplore</a></li></ul></div><div class="sidebar-contact"><h2 id="contact">Contact</h2><div class="contact"><div class="contact-row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 5l9 8 9-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><div><a href="mailto:zhaodeng@cugb.edu.cn"><strong>Email</strong></a><br>zhaodeng[@]cugb[DOT]edu[DOT]cn</div></div><div class="contact-row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><div><a href="https://sai.cugb.edu.cn/"><strong>Office</strong></a><br>School of Artificial Intelligence<br>China University of Geosciences (Beijing)<br>Beijing, China</div></div></div></div></aside><div class="homepage-content"><p>I am an Associate Professor &amp; Ph.D. Supervisor at <a href="https://sai.cugb.edu.cn/">the School of Artificial Intelligence</a>, <a href="https://www.cugb.edu.cn/">China University of Geosciences (Beijing)</a>, Beijing, China. For more information, please visit my <a href="https://scholar.cugb.edu.cn/scholar/scholarDetail/2944.shtml">academic profile at CUGB</a>.</p><div class="notice"><strong class="notice-title">Hiring</strong><p>We are constantly looking for self-motivated <strong>Ph.D. and Master Students</strong> to join our group at CUGB. If you are interested in our work and would like to join us, <strong>please do not hesitate to send me an <a href="mailto:zhaodeng@cugb.edu.cn">email</a> with or without your CV to start a conversation!</strong></p></div><h2 id="research-interests">Research Interests</h2><p>My research focuses on service computing and formal methods, particularly probabilistic predictive monitoring, service resilience, and trustworthy collaboration among intelligent services. I also investigate knowledge graphs, large language models, and multi-agent collaboration for geoscientific applications.</p><ul><li>Service Computing and Agentic Services Computing</li><li>Formal Methods and Signal Temporal Logic</li><li>Probabilistic Predictive Monitoring and Causal Analysis</li><li>Large Language Models, Knowledge Graphs, and AI for Geoscience</li></ul>
+<h2 id="publications">Selected Published Papers</h2><p class="paper-tools"><a href="assets/bib/publications.html" target="_blank" rel="noopener">All BibTeX</a></p><ul class="publications"><li id="paper-Zhao2026BSTL" data-year="2026"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou, Xiaoyan Meng, Xiao Xue, Ruixi Pan, Walid Gaaloul.</div><div class="paper-title"><strong>BSTL: Bayesian STL for Predictive Edge Service Monitoring With Probabilistic Guarantee</strong>,</div><div class="paper-venue">IEEE Transactions on Services Computing (TSC), 2026, 19(1):14-31. <strong class="ccf-rank">(CCF A)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11230104/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Zhao2026BSTL.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Zhao2024CSTL" data-year="2024"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou<sup>*</sup>, Wenbo Zhang<sup>*</sup>, Shuiguang Deng, Xiao Xue, Walid Gaaloul.</div><div class="paper-title"><strong>CSTL: Compositional Signal Temporal Logic for Adaptive Edge Service Monitoring</strong>,</div><div class="paper-venue">IEEE Transactions on Services Computing (TSC), 2024, 17(2):482-496. <strong class="ccf-rank">(CCF A)</strong></div><div class="paper-links"><a href="https://doi.org/10.1109/TSC.2024.3355133" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Zhao2024CSTL.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Zhao2023ASTL" data-year="2023"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou<sup>*</sup>, Zhipeng Cai, Sami Yangui, Xiao Xue.</div><div class="paper-title"><strong>ASTL: Accumulative STL With a Novel Robustness Metric for IoT Service Monitoring</strong>,</div><div class="paper-venue">IEEE Transactions on Mobile Computing (TMC), 2023, 22(10):5751-5768. <strong class="ccf-rank">(CCF A)</strong></div><div class="paper-links"><a href="https://doi.org/10.1109/TMC.2022.3179290" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Zhao2023ASTL.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Zhao2023CTL" data-year="2023"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou<sup>*</sup>, Patrick C. K. Hung, Shuiguang Deng, Xiao Xue, Walid Gaaloul.</div><div class="paper-title"><strong>CTL-Based Adaptive Service Composition in Edge Networks</strong>,</div><div class="paper-venue">IEEE Transactions on Services Computing (TSC), 2023, 16(2):1051-1065. <strong class="ccf-rank">(CCF A)</strong></div><div class="paper-links"><a href="https://dblp.org/rec/journals/tsc/ZhaoZHDXG23.html" target="_blank" rel="noopener">record</a>  <a href="assets/bib/Zhao2023CTL.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Existing6" data-year="2024"><div class="paper-authors">周长兵, <strong>赵登</strong>, 张文博, 孙骁, 薛霄.</div><div class="paper-title"><strong>聚合型时序逻辑驱动的复合服务联动定量监测</strong>,</div><div class="paper-venue">软件学报, 2024, 35(12):5419-5451. <strong class="ccf-rank">(CCF A)</strong></div><div class="paper-links"><a href="https://doi.org/10.13328/j.cnki.jos.007082" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Existing6.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Pan2026STLSC" data-year="2026"><div class="paper-authors">Ruixi Pan, Zhangbing Zhou, <strong>Deng Zhao</strong>, Feng Zhou, Walid Gaaloul.</div><div class="paper-title"><strong>STLSC: A Novel Spatial Composite STL for Dependency-Aware IoT Service Monitoring</strong>,</div><div class="paper-venue">IEEE Transactions on Services Computing (TSC), 2026, DOI: 10.1109/TSC.2026.3754521. <strong class="ccf-rank">(CCF A)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11803178/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Pan2026STLSC.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Existing3" data-year="2024"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou<sup>*</sup>.</div><div class="paper-title"><strong>Anomaly and Interestingness Detection in Timed Hierarchical Business Processes</strong>,</div><div class="paper-venue">IEEE Transactions on Engineering Management (TEM), 2024, 71:12619-12634. <strong class="ccf-rank">(CAA B)</strong></div><div class="paper-links"><a href="https://doi.org/10.1109/TEM.2022.3182413" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Existing3.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Existing7" data-year="2018"><div class="paper-authors">Zhangbing Zhou<sup>*</sup>, <strong>Deng Zhao</strong>, Gerhard P. Hancke, Lei Shu, Yunchuan Sun.</div><div class="paper-title"><strong>Cache-Aware Query Optimization in Multi-application Sharing Wireless Sensor Networks</strong>,</div><div class="paper-venue">IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMC), 2018, 48(3):401-417. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://doi.org/10.1109/TSMC.2016.2598398" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Existing7.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Zhao2025BSTL" data-year="2025"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou, Shuiguang Deng, Xiao Xue, Ruixi Pan, Jiangwei Li, Sami Yangui.</div><div class="paper-title"><strong>BSTL: Bayesian Signal Temporal Logic for Predictive Edge Service Monitoring</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2025: 453-462. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11169700/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Zhao2025BSTL.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Zhao2023ICWS" data-year="2023"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou<sup>*</sup>, Xiao Xue, Jin Diao, Sami Yangui, Bo Liu, Walid Gaaloul.</div><div class="paper-title"><strong>A Novel Logic-Based Adaptive Monitoring for Composite Edge Services</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2023: 310-317. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://doi.org/10.1109/ICWS60048.2023.00050" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Zhao2023ICWS.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Zhao2022ASTL" data-year="2022"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou<sup>*</sup>, Zhipeng Cai, Teng Long, Sami Yangui, Xiao Xue.</div><div class="paper-title"><strong>ASTL: Accumulative Signal Temporal Logic for IoT Service Monitoring</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2022: 256-265. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://doi.org/10.1109/ICWS55610.2022.00047" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Zhao2022ASTL.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Existing13" data-year="2021"><div class="paper-authors"><strong>Deng Zhao</strong>, Zhangbing Zhou<sup>*</sup>, Xiao Xue, Zhuofeng Zhao, Walid Gaaloul, Wenbo Zhang.</div><div class="paper-title"><strong>CTL-Based Dynamic IoT Service Composition</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2021: 381-388. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://dblp.org/rec/conf/icws/ZhaoZXZGZ21" target="_blank" rel="noopener">record</a>  <a href="assets/bib/Existing13.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Zhou2018Energy" data-year="2018"><div class="paper-authors">Zhangbing Zhou<sup>*</sup>, <strong>Deng Zhao</strong>, Lu Liu, Patrick C. K. Hung.</div><div class="paper-title"><strong>Energy-Aware Composition for Wireless Sensor Networks as a Service</strong>,</div><div class="paper-venue">Future Generation Computer Systems (FGCS), 2018, 80:299-310. <strong class="ccf-rank">(CAS Zone 1)</strong></div><div class="paper-links"><a href="https://doi.org/10.1016/j.future.2017.02.050" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Zhou2018Energy.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Li2024EOSM" data-year="2024"><div class="paper-authors">Jiangwei Li, <strong>Deng Zhao</strong>, Zhensheng Shi, Lin Meng, Walid Gaaloul, Zhangbing Zhou.</div><div class="paper-title"><strong>Energy-Efficient Online Service Migration in Edge Networks</strong>,</div><div class="paper-venue">IEEE Internet of Things Journal (IoT-J), 2024, 11(18):29689-29708. <strong class="ccf-rank">(CAS Zone 1)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10540573/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Li2024EOSM.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Chen2026JPSTL" data-year="2026"><div class="paper-authors">Yixuan Chen, Zhangbing Zhou, <strong>Deng Zhao</strong>, Jiangwei Li.</div><div class="paper-title"><strong>JPSTL: Joint Probabilistic Signal Temporal Logic for Predictive Composition Monitoring</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2026: 868-875. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11670075/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Chen2026JPSTL.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Li2026FileMigration" data-year="2026"><div class="paper-authors">Jiangwei Li, Zhangbing Zhou, Sami Yangui, <strong>Deng Zhao</strong>, Yixuan Chen, Zhenjie Yu.</div><div class="paper-title"><strong>A File-Centric Collaborative Migration Framework for Containerized Services in Edge Computing</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2026: 1-8. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/11670087/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Li2026FileMigration.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Li2024EnergyAware" data-year="2024"><div class="paper-authors">Jiangwei Li, Zhangbing Zhou, <strong>Deng Zhao</strong>, Zhensheng Shi, Lin Meng, Walid Gaaloul.</div><div class="paper-title"><strong>Energy-Aware Service Migration in End-Edge-Cloud Collaborative Networks</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2024: 974-979. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10707498/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Li2024EnergyAware.html" target="_blank" rel="noopener">bib</a></div></li>
+<li id="paper-Xu2018WSN" data-year="2018"><div class="paper-authors">Jiabei Xu, <strong>Deng Zhao</strong>, Zhangbing Zhou, Walid Gaaloul, Yucong Duan.</div><div class="paper-title"><strong>Energy-Efficient WSN Service Composition for Concurrent Applications</strong>,</div><div class="paper-venue">IEEE International Conference on Web Services (ICWS), 2018: 74-81. <strong class="ccf-rank">(CCF B)</strong></div><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/8456334/" target="_blank" rel="noopener">paper</a>  <a href="assets/bib/Xu2018WSN.html" target="_blank" rel="noopener">bib</a></div></li></ul><h2 id="projects">Projects</h2><ul><li>NSFC Young Scientists Fund (Type C), 2025–2027.</li><li>Deep Earth National Major Science and Technology Projects (Sub-task), 2024–2028.</li><li>Deep Earth National Major Science and Technology Projects (Sub-task), 2026–2030.</li><li>NSFC Special Program, 2026–2027.</li></ul><section class="academic-services" aria-labelledby="academic-services"><h2 id="academic-services">Academic Services</h2>
+<h3>Organization Committee</h3><ul><li><strong>Publicity Co-Chair</strong>, <a href="https://www.redcad.org/events/icsoc2024/index.html">International Conference on Service-Oriented Computing (ICSOC 2024)</a></li>
+<li><strong>Session Chair</strong>, <a href="https://services.conferences.computer.org/2025/icws-2025/">IEEE International Conference on Web Services (ICWS 2025)</a></li>
+<li><strong>Special Session Co-Chair</strong>, <a href="https://indin2027.ieee-ies.org/">IEEE International Conference on Industrial Informatics (INDIN 2027)</a><ul><li><a href="https://indin2027.ieee-ies.org/program/index.html#:~:text=SS05%20%2D%20Agentic%20AI%20and%20Intelligent%20Services%20for%20Industrial%20Systems">SS05: Agentic AI and Intelligent Services for Industrial Systems</a></li></ul></li>
+<li><strong>Special Session Co-Chair</strong>, <a href="https://isie2027.ieee-ies.org/">IEEE International Symposium on Industrial Electronics (ISIE 2027)</a><ul><li><a href="https://isie2027.ieee-ies.org/program/special-sessions/ss43-agentic-ai-for-industrial-and-energy-systems/">SS43: Agentic AI for Industrial and Energy Systems</a></li></ul></li></ul>
+<h3>Program Committee</h3><ul><li><a href="https://services.conferences.computer.org/2026/icws/">IEEE International Conference on Web Services (ICWS 2026)</a></li><li><a href="https://services.conferences.computer.org/2025/icws-2025/">IEEE International Conference on Web Services (ICWS 2025)</a></li><li><a href="https://www.must.edu.mo/id-13630/article/view/id-41077.html?locale=en_US">CCF International Conference on Service Science (ICSS 2026)</a></li><li><a href="https://easychair.org/cfp/cscwd2024">International Conference on Computer Supported Cooperative Work in Design (CSCWD 2024)</a></li></ul>
+<h3>Special Issue Editor</h3><ul><li><strong>Guest Editor</strong>, <a href="https://www.mdpi.com/journal/applsci">Applied Sciences</a><ul><li><a href="https://www.mdpi.com/journal/applsci/special_issues/A38E896651">IoT Health Monitoring</a></li></ul></li></ul>
+<h3>Journal Reviewer</h3><ul><li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4629386">IEEE Transactions on Services Computing (TSC)</a></li><li><a href="https://www.computer.org/digital-library/journals/tk/cfp-ieee-transactions-on-knowledge-data-engineering">IEEE Transactions on Knowledge and Data Engineering (TKDE)</a></li><li><a href="https://www.computer.org/digital-library/journals/tq/cfp-dependable-secure-computing">IEEE Transactions on Dependable and Secure Computing (TDSC)</a></li><li><a href="https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security">IEEE Transactions on Information Forensics and Security (TIFS)</a></li><li><a href="https://www.ieeesmc.org/publications/transactions-on-smc-systems/">IEEE Transactions on Systems, Man, and Cybernetics: Systems (TSMC)</a></li><li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=9424">IEEE Transactions on Industrial Informatics (TII)</a></li><li><a href="https://dl.acm.org/journal/tkdd">ACM Transactions on Knowledge Discovery from Data (TKDD)</a></li></ul></section></div></div>
