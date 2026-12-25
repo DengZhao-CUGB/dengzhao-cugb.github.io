@@ -25,3 +25,5 @@
 .md-typeset #about,.md-typeset #hiring{scroll-margin-top:4rem}
 
 .md-typeset .paper-title a,.md-typeset .paper-title a:visited{color:var(--md-default-fg-color);font-weight:400}.md-typeset .paper-title a:hover{color:var(--md-default-fg-color);text-decoration:underline}.md-typeset .paper-source{color:var(--md-typeset-a-color);font-weight:400}.md-typeset .patent-list .achievement-details{margin-top:0}
+
+.md-typeset .patent-list a.patent-title,.md-typeset .patent-list a.patent-title:visited{display:inline;color:var(--md-default-fg-color);font-weight:400}.md-typeset .patent-list a.patent-title:hover{text-decoration:underline}.md-typeset .patent-link-note{font-size:.65rem;color:var(--md-default-fg-color--light)}
